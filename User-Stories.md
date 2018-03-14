@@ -11,7 +11,7 @@
 - Start the game (button is available after 1 person joins).
 - Kick people out.
 - Reserve spots.
-- Determine difficulty level (infection marker starting point)
+- Set difficulty level (infection marker starting point)
 - Choose whether cards should be played face up or not.
 
 ## As a user that joins a game, I want to...
