@@ -34,7 +34,7 @@
 - Be able to see how many cards are in the discard pile (possibly inspect/search through them).
 - See who is automatically selected to go first.
 
-# GAME START
+# PLAY GAME
 ## As a player, I want to...
 - Fake play -> visualize the strategy => don't let them actually do something wrong/tell them it's wrong. It won't be solid until the last play is performed: "Are you sure you want to do this?"
 - Not be able to make illegal moves- the game should prevent them from happening.
