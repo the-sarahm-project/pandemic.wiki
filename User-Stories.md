@@ -110,7 +110,7 @@
 - Look at the top 6 cards of the infection deck and put them in any order you choose then put them back on top of the infection deck.
 
 ### One Quiet Night
-- Skip the next Playing the infector phase
+- Skip the next Infect Cities step (do not flip over any Infection Cards).
 
 ### Government Grant
 - Put a research station on any city.
