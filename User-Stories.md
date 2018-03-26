@@ -54,7 +54,7 @@
 ## As the Operations Expert, I want to be able to...
 - As an action, build a research station in his current city without discarding (or using) a City card, or
 - As an action, once per turn, move from a research station to any city by discarding any City card.
-  - The Dispatcher may not use the Operations Expert's special move ability when moving the OPeration Expert's pawn.
+  - The Dispatcher may not use the Operations Expert's special move ability when moving the Operation Expert's pawn.
 
 ## As the Quarantine Specialist, I want to be able to...
 - Prevent both outbreaks and the placement of disease cubes in the city she is in _and_ all cities connected to that city. She does not affect cubes placed during setup.
