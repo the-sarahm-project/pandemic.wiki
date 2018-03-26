@@ -14,8 +14,10 @@
 - Player Cards
 # Total number of research stations
 # Users
+- keys can be the order number
 - Role (game logic)
 - Card collection
+- turn order
 # Cards
 - Player Cards
 - Epidemic cards
@@ -25,3 +27,7 @@
 - City cards
 - Epidemic cards
 - Event cards
+# Current turn: (how many moves made)
+# Number of players
+
+User's turns/order? Game status?
