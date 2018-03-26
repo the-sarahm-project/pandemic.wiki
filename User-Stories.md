@@ -52,7 +52,7 @@
   - The Medic also prevents placing disease cubes (and outbreaks) of _cured_ diseases in his location.
 
 ## As the Operations Expert, I want to be able to...
-- As an action, build a research stationin his current city without discarding (or using) a City card, or
+- As an action, build a research station in his current city without discarding (or using) a City card, or
 - As an action, once per turn, move from a research station to any city by discarding any City card.
   - The Dispatcher may not use the Operations Expert's special move ability when moving the OPeration Expert's pawn.
 
