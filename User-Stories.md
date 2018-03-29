@@ -11,7 +11,7 @@
 - Start the game (button is available after 1 person joins).
 - Kick people out.
 - Reserve spots.
-- Set difficulty level (infection marker starting point)
+- Set difficulty level (number of epidemic cards)
 - Choose whether cards should be played face up or not.
 
 ## As a user that joins a game, I want to...
@@ -25,7 +25,7 @@
 - Watch as outbreaks and cure markers are placed.
 - Watch as the infection rate marker is placed.
 - Watch as the Infection cards are flipped.
-- Watch as cities are infecte with disease cubes.
+- Watch as cities are infected with disease cubes.
 - Watch as each player receives a role.
 - Watch as the player pawns are placed in Atlanta.
 - Watch as the Epidemic cards are shuffled into the Player Deck.
